@@ -49,8 +49,8 @@ import (
 	_ "github.com/TechBlueprints/disunified/internal/drivers/podman"
 	_ "github.com/TechBlueprints/disunified/internal/drivers/proxmox"
 	_ "github.com/TechBlueprints/disunified/internal/drivers/sonic"
-	_ "github.com/TechBlueprints/disunified/internal/drivers/tplink-easysmart"
 	_ "github.com/TechBlueprints/disunified/internal/drivers/stub"
+	_ "github.com/TechBlueprints/disunified/internal/drivers/tplink-easysmart"
 )
 
 // buildVersion is this bridge's own version, stamped by the release build
